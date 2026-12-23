@@ -1,4 +1,4 @@
-#
+
 select avg(credits) as avg_credits from courses;
 select last_name,count(*) as cnt from students group by last_name;
 select department,count(*) as dept_cnt from instructors group by department;
